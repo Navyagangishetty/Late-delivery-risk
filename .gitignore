@@ -1,0 +1,13 @@
+# Your data stays out of git: we load our own copy of it when we run your project.
+data/*
+!data/README.md
+
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.db
+.DS_Store
+Thumbs.db
